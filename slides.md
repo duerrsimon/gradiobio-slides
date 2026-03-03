@@ -172,9 +172,7 @@ Using APIs
 
 ## BioModals
 
-<div class="w-[140%] h-[140%] origin-top-left" style="transform: scale(0.71);">
-  <iframe src="https://github.com/hgbrian/biomodals" width="100%" height="100%"></iframe>
-</div>
+![](/image-17.png)
 
 </div>
 </div>
