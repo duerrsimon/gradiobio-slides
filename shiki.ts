@@ -10,8 +10,8 @@ export default defineShikiSetup(() => {
       'js',
       'typescript',
       'cpp',
-      'docker'
-
+      'docker',
+      'python',
     ],
     transformers: [
       // ...
